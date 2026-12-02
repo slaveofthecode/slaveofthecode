@@ -548,10 +548,10 @@
       "title": "AI Engineering Specialization Program",
       "pdfDescription": "18-module syllabus with hands-on labs, program schedule, and capstone project details for building, evaluating, and operating production AI systems.",
       "description": "16-week hands-on program (18 modules, 15 labs, capstone project) in Python and TypeScript covering multi-provider LLM integration, structured outputs, RAG, tool-using agents with MCP, automated evaluations, security, observability, and cost/latency control for production AI products.",
-      "progress": 23,
+      "progress": 36,
       "status": "in-progress",
       "startedAt": "2026-11-10",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-02",
       "academyUrl": "https://www.commitacademy.io/curso-ai-engineering",
       "links": [
         {

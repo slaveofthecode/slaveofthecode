@@ -522,10 +522,10 @@
       "title": "Cloud, AWS & Infrastructure Professional Program",
       "description": "Master cloud computing fundamentals and advanced practices with AWS: design, deploy and operate scalable applications in the cloud. Covers key technologies such as Terraform, Docker and Kubernetes, with hands-on exercises and a real final project. Includes 16 weeks of structured content, live mentoring and access to a real AWS account to apply what you learn.",
       "pdfDescription": "Master AWS fundamentals and infrastructure practices with Terraform, Docker, Kubernetes and a hands-on final project.",
-      "progress": 32,
+      "progress": 56,
       "status": "in-progress",
       "startedAt": "2026-09-28",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-15",
       "academyUrl": "https://www.commitacademy.io/curso-cloud",
       "links": [
         {
@@ -548,10 +548,10 @@
       "title": "AI Engineering Specialization Program",
       "pdfDescription": "18-module syllabus with hands-on labs, program schedule, and capstone project details for building, evaluating, and operating production AI systems.",
       "description": "16-week hands-on program (18 modules, 15 labs, capstone project) in Python and TypeScript covering multi-provider LLM integration, structured outputs, RAG, tool-using agents with MCP, automated evaluations, security, observability, and cost/latency control for production AI products.",
-      "progress": 36,
+      "progress": 40,
       "status": "in-progress",
       "startedAt": "2026-11-10",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-15",
       "academyUrl": "https://www.commitacademy.io/curso-ai-engineering",
       "links": [
         {

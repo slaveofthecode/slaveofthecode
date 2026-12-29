@@ -959,6 +959,7 @@ Merged into `main` after the cutover (see PRs #20/#21):
 
 ## Automated RAG sync
 <!-- rag-sync-log -->
+- Automated RAG snapshot sync for cv.json commit `0acb1b972295f0037438a7dbcaaedba6265586ab` (workflow run 52417511967).
 - Automated RAG snapshot sync for cv.json commit `d603a67eea7601e3d6c21c3a4cdf809401aa0336` (workflow run 49580506175).
 - Automated RAG snapshot sync for cv.json commit `62993bf4d563ec74069915b7870c75510774378e` (workflow run 46876516891).
 - Automated RAG snapshot sync for cv.json commit `eed31c4db09c04806baccf0abb990f6a52272d22` (workflow run 46448748806).

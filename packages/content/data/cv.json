@@ -522,10 +522,10 @@
       "title": "Cloud, AWS & Infrastructure Professional Program",
       "description": "Master cloud computing fundamentals and advanced practices with AWS: design, deploy and operate scalable applications in the cloud. Covers key technologies such as Terraform, Docker and Kubernetes, with hands-on exercises and a real final project. Includes 16 weeks of structured content, live mentoring and access to a real AWS account to apply what you learn.",
       "pdfDescription": "Master AWS fundamentals and infrastructure practices with Terraform, Docker, Kubernetes and a hands-on final project.",
-      "progress": 56,
+      "progress": 57,
       "status": "in-progress",
       "startedAt": "2026-09-28",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-29",
       "academyUrl": "https://www.commitacademy.io/curso-cloud",
       "links": [
         {
@@ -548,10 +548,10 @@
       "title": "AI Engineering Specialization Program",
       "pdfDescription": "18-module syllabus with hands-on labs, program schedule, and capstone project details for building, evaluating, and operating production AI systems.",
       "description": "16-week hands-on program (18 modules, 15 labs, capstone project) in Python and TypeScript covering multi-provider LLM integration, structured outputs, RAG, tool-using agents with MCP, automated evaluations, security, observability, and cost/latency control for production AI products.",
-      "progress": 40,
+      "progress": 54,
       "status": "in-progress",
       "startedAt": "2026-11-10",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-29",
       "academyUrl": "https://www.commitacademy.io/curso-ai-engineering",
       "links": [
         {
@@ -559,10 +559,28 @@
           "url": "https://www.commitacademy.io/curso-ai-engineering"
         }
       ],
-      "tags": ["RAG", "MCP", "LLM", "AI Engineering", "Python", "Pydantic"]
+      "tags": [
+        "RAG",
+        "MCP",
+        "LLM",
+        "AI Engineering",
+        "Python",
+        "Pydantic",
+        "LangChain"
+      ]
     }
   ],
   "personalProjects": [
+    {
+      "id": "bpe-basic-py",
+      "name": "BPE Basic in Python",
+      "lastCommit": "2026-12-28",
+      "description": "A step-by-step Python simulator that explains Byte-Pair Encoding (BPE) from scratch—covering pre-tokenization, pair counting, merging, encoding, and decoding with zero external dependencies.",
+      "tech": ["BPE", "Python", "Tokenizer", "Corpus", "Merge-Fusion", "Token"],
+      "repoUrl": "https://github.com/slaveofthecode/bpe-basic-py",
+      "productionUrl": "",
+      "thumbnailUrl": "/images/projects/thumbnail__bpe-basic-py.png"
+    },
     {
       "id": "github-inspector-ai",
       "name": "GitHub Inspector",

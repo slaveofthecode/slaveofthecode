@@ -152,8 +152,9 @@ describe("renderCvPdf", () => {
     expect(flat).toContain("Tech: Next.js, React,");
     for (const project of content.personalProjects) {
       expect(flat).not.toContain(cleanUrl(project.repoUrl));
-      expect(flat).not.toContain(cleanUrl(project.productionUrl));
       expect(raw).toContain(project.repoUrl);
+      if (!project.productionUrl) continue;
+      expect(flat).not.toContain(cleanUrl(project.productionUrl));
       expect(raw).toContain(project.productionUrl);
     }
 

@@ -70,15 +70,17 @@ const { preview, rest } = splitProjectPreview(sortedItems);
               <Icon name={iconName(project.repoUrl)} class="h-3.5 w-3.5" />
               {t.projects.repo}
             </a>
-            <a
-              href={project.productionUrl}
-              rel="noopener"
-              target="_blank"
-              class="inline-flex items-center gap-1.5 text-muted underline-offset-4 transition-colors hover:text-fg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fg"
-            >
-              <Icon name={iconName(project.productionUrl)} class="h-3.5 w-3.5" />
-              {t.projects.live}
-            </a>
+            {project.productionUrl ? (
+              <a
+                href={project.productionUrl}
+                rel="noopener"
+                target="_blank"
+                class="inline-flex items-center gap-1.5 text-muted underline-offset-4 transition-colors hover:text-fg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fg"
+              >
+                <Icon name={iconName(project.productionUrl)} class="h-3.5 w-3.5" />
+                {t.projects.live}
+              </a>
+            ) : null}
             <span class="ml-auto inline-flex items-center gap-1.5 whitespace-nowrap">
               <span class="text-subtle">{t.projects.lastCommit}</span>
               <time datetime={project.lastCommit} class="font-bold text-fg">

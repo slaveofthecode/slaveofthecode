@@ -876,6 +876,10 @@ Merged into `main` after the cutover (see PRs #20/#21):
   - Only `packages/content/data/cv.json` changed; generated RAG artifacts are intentionally not
     regenerated in this test branch, so `check:rag-freshness` fails by design.
   - Checks green: lint, typecheck, **183 tests**, build, check:boundaries.
+- **`feat/update-progres-28DEC26`:** course progress updated in `cv.json` and the "BPE Basic in
+  Python" and "LangChain Test Models" personal projects added. Neither has a live demo, so
+  `personalProjects[].productionUrl` is
+  now optional (empty or missing); the web card and both PDFs omit the live link.
 
 ## Next steps
 - **`test/rag-generation` (this branch):** human to commit and push this STATUS update, then ask for

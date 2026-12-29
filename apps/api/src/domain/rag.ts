@@ -165,7 +165,7 @@ export function buildChunks(content: Content): RagChunk[] {
         project.description,
         project.tech.length > 0 ? `Tech: ${project.tech.join(", ")}` : null,
         `Repository: ${project.repoUrl}`,
-        `Live: ${project.productionUrl}`,
+        project.productionUrl ? `Live: ${project.productionUrl}` : null,
       ]),
     });
   }

@@ -8,7 +8,11 @@ export const personalProjectSchema = z.object({
   description: z.string().min(1),
   tech: z.array(z.string().min(1)),
   repoUrl: z.string().url(),
-  productionUrl: z.string().url(),
+  // Empty or missing means there is no live demo.
+  productionUrl: z.preprocess(
+    (value) => (value === "" ? undefined : value),
+    z.string().url().optional(),
+  ),
   thumbnailUrl: assetUrlSchema,
 });
 

@@ -582,6 +582,16 @@
       "thumbnailUrl": "/images/projects/thumbnail__bpe-basic-py.png"
     },
     {
+      "id": "langchain-test-models",
+      "name": "LangChain Test Models",
+      "lastCommit": "2026-12-28",
+      "description": "Test several AI models on your own cases and see which one gets them right. Built with TypeScript and LangChain.",
+      "tech": ["TypeScript", "LangChain", "OpenAI", "LLM", "Prompts"],
+      "repoUrl": "https://github.com/slaveofthecode/langchain-test-models",
+      "productionUrl": "",
+      "thumbnailUrl": "/images/projects/thumbnail__langchain-test-models.png"
+    },
+    {
       "id": "github-inspector-ai",
       "name": "GitHub Inspector",
       "lastCommit": "2026-09-14",

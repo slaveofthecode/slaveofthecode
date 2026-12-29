@@ -193,7 +193,9 @@ function drawProjectFooter(
 ): void {
   const links = [
     { label: strings.projects.repo, url: project.repoUrl },
-    { label: strings.projects.live, url: project.productionUrl },
+    ...(project.productionUrl
+      ? [{ label: strings.projects.live, url: project.productionUrl }]
+      : []),
   ];
   const separator = "  ·  ";
   const separatorWidth = ctx.font.widthOfTextAtSize(separator, size);
@@ -1267,11 +1269,16 @@ export async function renderCvPdf(
           `${strings.projects.lastCommit}: ${formatLongDate(project.lastCommit)}`,
           { size: 9, gap: 2 },
         );
-        writeUnwrapped(ctx, `Repo: ${pdfUrl(project.repoUrl)}`, { size: 9 });
-        writeUnwrapped(ctx, `Live: ${pdfUrl(project.productionUrl)}`, {
+        writeUnwrapped(ctx, `Repo: ${pdfUrl(project.repoUrl)}`, {
           size: 9,
-          gap: 8,
+          gap: project.productionUrl ? undefined : 8,
         });
+        if (project.productionUrl) {
+          writeUnwrapped(ctx, `Live: ${pdfUrl(project.productionUrl)}`, {
+            size: 9,
+            gap: 8,
+          });
+        }
       } else {
         drawProjectCard(ctx, project);
       }

@@ -304,6 +304,15 @@ describe("nowItemSchema", () => {
 });
 
 describe("personalProjectSchema", () => {
+  it("treats an empty productionUrl as no live demo", () => {
+    const result = personalProjectSchema.safeParse({
+      ...validPersonalProject,
+      productionUrl: "",
+    });
+    expect(result.success && result.data.productionUrl).toBeUndefined();
+    expect(result.success).toBe(true);
+  });
+
   it("accepts a valid project", () => {
     expect(personalProjectSchema.safeParse(validPersonalProject).success).toBe(
       true,
